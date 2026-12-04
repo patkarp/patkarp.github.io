@@ -1,6 +1,23 @@
-remote_theme: pages-themes/midnight@v0.2.0
-plugins:
-- jekyll-remote-theme
-
 title: Prathamesh Patkar
-description: Personal Profile Page
+tagline: Site Reliability Engineer building with AI
+description: >-
+  Senior SRE with 10+ years in cloud, Kubernetes and distributed systems.
+  I design and build real projects with Claude and write up how, so you can build your own.
+url: https://patkarp.github.io
+author:
+  name: Prathamesh Patkar
+linkedin: https://www.linkedin.com/in/prathameshpatkar/
+github: https://github.com/patkarp
+
+permalink: /blog/:year/:month/:title/
+markdown: kramdown
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+defaults:
+  - scope: { path: "", type: posts }
+    values: { layout: post }
+
+exclude: [README.md, Gemfile, Gemfile.lock, vendor]

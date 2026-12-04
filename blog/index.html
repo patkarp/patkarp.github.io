@@ -1,0 +1,27 @@
+---
+layout: default
+title: Blog
+description: Notes on designing and building real projects with AI.
+---
+<section class="wrap">
+  <h1>Blog</h1>
+  <p class="lead">How I design and build real projects with Claude: the decisions, the prompts, what broke and what I'd do differently.</p>
+  {% if site.posts.size > 0 %}
+  <ul class="post-list">
+    {% for post in site.posts %}
+    <li>
+      <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
+      <span class="muted">{{ post.date | date: "%b %-d, %Y" }}</span>
+      {% if post.description %}<p>{{ post.description }}</p>{% endif %}
+    </li>
+    {% endfor %}
+  </ul>
+  {% else %}
+  <p>First articles are on the way:</p>
+  <ul class="post-list">
+    <li><strong>Tradebot:</strong> forward-testing an LLM trading agent against simple baselines</li>
+    <li><strong>Home Dashboard:</strong> a Home Assistant wall panel, kept in Git</li>
+    <li><strong>NAS build:</strong> a series, written as I go</li>
+  </ul>
+  {% endif %}
+</section>
