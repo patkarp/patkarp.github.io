@@ -2,10 +2,11 @@
   <div class="wrap nav">
     <a class="brand" href="{{ '/' | relative_url }}">Prathamesh Patkar</a>
     <nav>
+      <a href="{{ '/' | relative_url }}"{% if page.url == '/' %} class="active"{% endif %}>Home</a>
       <a href="{{ '/#projects' | relative_url }}">Projects</a>
-      <a href="{{ '/blog/' | relative_url }}">Blog</a>
+      <a href="{{ '/blog/' | relative_url }}"{% if page.url contains '/blog/' %} class="active"{% endif %}>Blog</a>
+      <a href="{{ '/about/' | relative_url }}"{% if page.url == '/about/' %} class="active"{% endif %}>About</a>
       <a href="{{ '/#work-with-me' | relative_url }}">Work with me</a>
-      <a href="{{ '/about/' | relative_url }}">About</a>
     </nav>
   </div>
 </header>

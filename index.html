@@ -1,92 +1,126 @@
 ---
 layout: default
 title: Prathamesh Patkar
-description: Senior SRE with 10+ years in automation, IaC, multi-cloud, Kubernetes and security hardening. I design and build real projects with Claude and write up how, so you can build your own.
+description: Senior SRE with 10+ years in automation, IaC, multi-cloud and security hardening. I design and build real projects with Claude and write up how, so you can build your own.
 ---
-<section class="hero">
-  <div class="wrap">
-    <p class="eyebrow">Senior SRE at LexisNexis Risk Solutions · Portland, Oregon</p>
-    <h1>I build reliable systems, and now I build them with AI.</h1>
-    <p class="lead">
-      For 10+ years I've architected resilient infrastructure for enterprise-scale operations: automation and IaC, multi-cloud, Kubernetes and security hardening.
-      These days I also design and ship my own projects with Claude, from an LLM trading research harness to a smart-home
-      wall panel and a home NAS, and I write up exactly how I did it so you can build your own.
-    </p>
-    <p class="cta">
-      <a class="btn" href="#projects">See the projects</a>
-      <a class="btn ghost" href="#work-with-me">Work with me</a>
-    </p>
+<section class="hero home-hero">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="eyebrow">Senior SRE · LexisNexis Risk Solutions · Portland, OR</p>
+      <h1>Hi, I'm Prathamesh.<br><span class="grad">I build reliable systems, now with AI.</span></h1>
+      <p class="lead">
+        10+ years of central automation and platform tooling at enterprise scale. On the side I design and ship my own
+        projects with Claude, and write up exactly how, so you can build your own.
+      </p>
+      <p class="cta">
+        <a class="btn" href="#projects">See what I'm building</a>
+        <a class="btn ghost" href="{{ '/about/' | relative_url }}">More about me</a>
+      </p>
+    </div>
+    <div class="terminal" aria-hidden="true">
+      <div class="term-bar"><span></span><span></span><span></span></div>
+<pre><span class="p">$</span> whoami
+prathamesh · senior SRE
+
+<span class="p">$</span> cat focus.txt
+automation · IaC · multi-cloud
+security hardening · AI-driven eng
+
+<span class="p">$</span> ls ~/side-projects
+tradebot/  home-dashboard/  nas/
+
+<span class="p">$</span> echo $OFF_HOURS
+hiking · cricket · biking · travel<span class="cursor">▍</span></pre>
+    </div>
+  </div>
+</section>
+
+<section class="wrap stats">
+  <div><strong>10+</strong><span>years in SRE and infrastructure</span></div>
+  <div><strong>Org-wide</strong><span>platform tooling in daily use</span></div>
+  <div><strong>3</strong><span>projects built with Claude</span></div>
+  <div><strong>Multi-cloud</strong><span>AWS · Azure · GCP</span></div>
+</section>
+
+<section class="wrap">
+  <h2>What I do</h2>
+  <div class="cards">
+    <article class="card">
+      <p class="emoji">⚙️</p>
+      <h3>Platform automation</h3>
+      <p>Central tooling and infrastructure as code that teams across the org build on, with security hardening as the default.</p>
+    </article>
+    <article class="card">
+      <p class="emoji">🤖</p>
+      <h3>Building with AI</h3>
+      <p>Using Claude and Copilot as pair engineers to design and ship real projects, with the same rigor as production.</p>
+    </article>
+    <article class="card">
+      <p class="emoji">✍️</p>
+      <h3>Writing it down</h3>
+      <p>Honest write-ups of how each build came together, so you can design your own.</p>
+    </article>
   </div>
 </section>
 
 <section id="projects" class="wrap">
   <h2>Projects</h2>
-  <p class="muted">Each one was designed and built with Claude as a pair engineer. Write-ups are linked as they're published.</p>
   <div class="cards">
-    <article class="card">
+    <article class="card project">
       <p class="tag">Python · LLM agents · Research</p>
-      <h3>Tradebot</h3>
-      <p>
-        A forward-test harness that checks, with evidence, whether a multi-agent LLM trading framework beats simple baselines.
-        The LLM proposes, plain code enforces the risk limits. Paper money only.
-      </p>
-      <p class="muted">Write-up coming soon</p>
+      <h3>📈 Tradebot</h3>
+      <p>A forward-test harness that checks, with evidence, whether a multi-agent LLM trading framework beats simple baselines. The LLM proposes, plain code enforces the risk limits. Paper money only.</p>
+      <p class="status">Write-up coming soon</p>
     </article>
-    <article class="card">
-      <p class="tag">Home Assistant · iPad panel · GitOps</p>
-      <h3>Home Dashboard</h3>
-      <p>
-        A Home Assistant setup with a wall-mounted iPad control panel, fully kept in Git.
-        Every change is checked in CI before it's merged, and Renovate opens weekly update PRs, so the house gets the same
-        treatment as production infrastructure.
-      </p>
-      <p class="muted">Write-up coming soon</p>
+    <article class="card project">
+      <p class="tag">Home Assistant · iPad · GitOps</p>
+      <h3>🏠 Home Dashboard</h3>
+      <p>A wall-mounted iPad panel for the whole house, with every change checked in CI and weekly update PRs. The home gets production treatment.</p>
+      <p class="status">Write-up coming soon</p>
     </article>
-    <article class="card">
+    <article class="card project">
       <p class="tag">Self-hosting · Docker · Storage</p>
-      <h3>Home NAS</h3>
-      <p>
-        Moving the smart home and self-hosted services from a Mac onto a UGREEN NAS.
-        I'm documenting the build as a series while it's in progress.
-      </p>
-      <p class="muted">In progress</p>
+      <h3>💾 Home NAS</h3>
+      <p>Moving the smart home and self-hosted services from a Mac onto a UGREEN NAS, documented as a series while it happens.</p>
+      <p class="status">In progress</p>
     </article>
   </div>
 </section>
 
-<section class="wrap">
-  <h2>Latest writing</h2>
-  {% if site.posts.size > 0 %}
-  <ul class="post-list">
-    {% for post in site.posts limit:3 %}
-    <li>
-      <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
-      <span class="muted">{{ post.date | date: "%b %-d, %Y" }}</span>
-    </li>
-    {% endfor %}
-  </ul>
-  {% else %}
-  <p>The first articles, on Tradebot and the Home Dashboard, are on the way. <a href="{{ '/feed.xml' | relative_url }}">Follow via RSS</a> or <a href="{{ site.linkedin }}">on LinkedIn</a>.</p>
-  {% endif %}
-  <p><a href="{{ '/blog/' | relative_url }}">All posts &rarr;</a></p>
+<section class="wrap split">
+  <div>
+    <h2>Latest writing</h2>
+    {% if site.posts.size > 0 %}
+    <ul class="post-list">
+      {% for post in site.posts limit:3 %}
+      <li><a href="{{ post.url | relative_url }}">{{ post.title }}</a> <span class="muted">{{ post.date | date: "%b %-d, %Y" }}</span></li>
+      {% endfor %}
+    </ul>
+    {% else %}
+    <p>The first articles, on Tradebot and the Home Dashboard, are on the way.</p>
+    {% endif %}
+    <p><a href="{{ '/blog/' | relative_url }}">Visit the blog &rarr;</a> · <a href="{{ '/feed.xml' | relative_url }}">RSS</a></p>
+  </div>
+  <div>
+    <h2>Off the clock</h2>
+    <p class="chips">
+      <span>🥾 Hiking Oregon</span><span>✈️ Travelling</span><span>🚲 Casual biking</span><span>🏏 Cricket</span>
+      <span>🏠 Home automation</span><span>📺 Tech blogs and vlogs</span><span>🚗 Auto enthusiast</span>
+    </p>
+    <p><a href="{{ '/about/#interests' | relative_url }}">More about me &rarr;</a></p>
+  </div>
 </section>
 
-<section id="work-with-me" class="wrap"><div class="panel">
-  <h2>Work with me</h2>
-  <p>I'm open to conversations about:</p>
-  <ul class="checks">
-    <li><strong>Roles</strong> in SRE, platform engineering, security hardening and AI-driven engineering</li>
-    <li><strong>Consulting</strong> on designing an AI-assisted project, from first idea to a working, tested build</li>
-    <li><strong>Reliability reviews</strong> for Kubernetes, AWS and CI/CD setups</li>
-  </ul>
-  <p class="cta"><a class="btn" href="{{ site.linkedin }}">Message me on LinkedIn</a></p>
-</div></section>
-
-<section id="about" class="wrap">
-  <h2>About me</h2>
-  <p>
-    Senior SRE at LexisNexis Risk Solutions, based in Portland, Oregon. M.S. in Computer Science from Oregon State.
-    Off the keyboard you'll find me on an Oregon trail, on a bike, watching cricket or planning the next trip.
-  </p>
-  <p><a class="btn ghost" href="{{ '/about/' | relative_url }}">The longer story: career, skills and life outside work &rarr;</a></p>
+<section id="work-with-me" class="wrap">
+  <div class="panel cta-band">
+    <div>
+      <h2>Work with me</h2>
+      <ul class="checks">
+        <li><strong>Roles</strong> in SRE, platform engineering, security hardening and AI-driven engineering</li>
+        <li><strong>Consulting</strong> on designing an AI-assisted project, from first idea to a working, tested build</li>
+        <li><strong>Reliability reviews</strong> for cloud, IaC and CI/CD setups</li>
+      </ul>
+    </div>
+    <p><a class="btn" href="{{ site.linkedin }}">Message me on LinkedIn</a></p>
+  </div>
 </section>
