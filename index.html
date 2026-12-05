@@ -1,189 +1,126 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Prathamesh Patkar's GitHub">
-    <meta name="author" content="Prathamesh Patkar">
-    <title>Prathamesh Patkar - Portfolio</title>
-    <style>
-        body {
-            font-family: 'Roboto', sans-serif;
-            background-color: #121212;
-            color: #e0e0e0;
-            margin: 0;
-            padding: 0;
-        }
-        header {
-            background-color: #1f1f1f;
-            color: #76c7c0;
-            padding: 1.5rem;
-            text-align: center;
-            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
-        }
-        h1 {
-            margin: 0;
-            font-size: 2.5rem;
-        }
-        section {
-            padding: 3rem;
-            text-align: center;
-        }
-        .container {
-            max-width: 960px;
-            margin: auto;
-            padding: 2rem;
-            background-color: #1c1c1c;
-            border-radius: 8px;
-            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.6);
-        }
-        .section-header {
-            font-size: 2rem;
-            margin-bottom: 1.5rem;
-            color: #76c7c0;
-        }
-        p, ul {
-            text-align: justify;
-        }
-        ul {
-            list-style-type: none;
-            padding: 0;
-        }
-        li {
-            background-color: #262626;
-            margin: 0.5rem 0;
-            padding: 1rem;
-            border-radius: 5px;
-            transition: transform 0.2s;
-        }
-        li:hover {
-            transform: scale(1.02);
-        }
-        .profile-link {
-            background-color: #76c7c0;
-            color: #ffffff;
-            padding: 0.8rem 1.2rem;
-            text-decoration: none;
-            font-size: 1.2rem;
-            border-radius: 5px;
-            margin-top: 1rem;
-            display: inline-block;
-            transition: background-color 0.3s;
-        }
-        .profile-link:hover {
-            background-color: #5fa29a;
-        }
-        a {
-            color: #76c7c0;
-            text-decoration: none;
-        }
-        a:hover {
-            text-decoration: underline;
-        }
-        footer {
-            background-color: #1f1f1f;
-            color: white;
-            padding: 1rem;
-            text-align: center;
-            box-shadow: 0 -2px 6px rgba(0, 0, 0, 0.5);
-        }
-        .twitter-timeline {
-            margin-top: 2rem;
-            border-radius: 8px;
-        }
-    </style>
-    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
-</head>
-<body>
+---
+layout: default
+title: Prathamesh Patkar
+description: Senior SRE with 10+ years in automation, IaC, multi-cloud and security hardening. I design and build real projects with Claude and write up how, so you can build your own.
+---
+<section class="hero home-hero">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="eyebrow">Senior SRE · LexisNexis Risk Solutions · Portland, OR</p>
+      <h1>Hi, I'm Prathamesh.<br><span class="grad">I build reliable systems, now with AI.</span></h1>
+      <p class="lead">
+        10+ years of central automation and platform tooling at enterprise scale. On the side I design and ship my own
+        projects with Claude, and write up exactly how, so you can build your own.
+      </p>
+      <p class="cta">
+        <a class="btn" href="#projects">See what I'm building</a>
+        <a class="btn ghost" href="{{ '/about/' | relative_url }}">More about me</a>
+      </p>
+    </div>
+    <div class="terminal" aria-hidden="true">
+      <div class="term-bar"><span></span><span></span><span></span></div>
+<pre><span class="p">$</span> whoami
+prathamesh · senior SRE
 
-    <header>
-        <h1>Prathamesh Patkar's Portfolio</h1>
-    </header>
+<span class="p">$</span> cat focus.txt
+automation · IaC · multi-cloud
+security hardening · AI-driven eng
 
-    <section>
-        <div class="container">
-            <h2 class="section-header">Introduction</h2>
-            <p>
-                Hello, I am Prathamesh Patkar, a Senior Software Engineer with over 9+ years of experience in architecting resilient infrastructure for enterprise-scale operations.
-                I am passionate about cloud technologies, Kubernetes, and distributed systems, and I love exploring new and innovative ways to solve infrastructure challenges.
-            </p>
-        </div>
-    </section>
+<span class="p">$</span> ls ~/side-projects
+tradebot/  home-dashboard/  nas/
 
-    <section>
-        <div class="container">
-            <h2 class="section-header">Experience</h2>
-            <ul>
-                <li><strong>Senior Site Reliability Engineer</strong> - Cirium Inc – RELX Analytic Group, Portland, Oregon (June 2019 - Present)</li>
-                <li><strong>Site Reliability Engineer</strong> - Symantec Corp, Eugene, Oregon (April 2018 - April 2019)</li>
-                <li><strong>Software Engineer</strong> - IT Infrastructure OSU, Corvallis, Oregon (June 2015 - December 2016)</li>
-            </ul>
-            <p>
-                With a focus on reliability, scalability, and security, I’ve led efforts in automating CI/CD pipelines, managing Kubernetes clusters, and designing resilient architectures in AWS.
-            </p>
-        </div>
-    </section>
+<span class="p">$</span> echo $OFF_HOURS
+hiking · cricket · biking · travel<span class="cursor">▍</span></pre>
+    </div>
+  </div>
+</section>
 
-    <section>
-        <div class="container">
-            <h2 class="section-header">Education</h2>
-            <ul>
-                <li><strong>Master of Science</strong> in Computer Science - Oregon State University (2016)</li>
-                <li><strong>Bachelor of Science</strong> in Computer Science - Mumbai University (2014)</li>
-            </ul>
-            <p>
-                My education provided a deep understanding of distributed systems, cloud architecture, and development methodologies.
-            </p>
-        </div>
-    </section>
+<section class="wrap stats">
+  <div><strong>10+</strong><span>years in SRE and infrastructure</span></div>
+  <div><strong>Org-wide</strong><span>platform tooling in daily use</span></div>
+  <div><strong>3</strong><span>projects built with Claude</span></div>
+  <div><strong>Multi-cloud</strong><span>AWS · Azure · GCP</span></div>
+</section>
 
-    <section>
-        <div class="container">
-            <h2 class="section-header">Skills</h2>
-            <ul>
-                <li>Languages: Java, Python, NodeJS, SQL, Terraform, Groovy</li>
-                <li>Cloud & Virtualization: AWS, Azure, GCP, Kubernetes, Docker</li>
-                <li>CI/CD Tools: Jenkins, Helm, Kustomize, GitLab</li>
-                <li>Monitoring: Datadog, Prometheus, Grafana</li>
-                <li>Database Systems: MySQL, MongoDB, Redshift</li>
-            </ul>
-        </div>
-    </section>
+<section class="wrap">
+  <h2>What I do</h2>
+  <div class="cards">
+    <article class="card">
+      <p class="emoji">⚙️</p>
+      <h3>Platform automation</h3>
+      <p>Central tooling and infrastructure as code that teams across the org build on, with security hardening as the default.</p>
+    </article>
+    <article class="card">
+      <p class="emoji">🤖</p>
+      <h3>Building with AI</h3>
+      <p>Using Claude and Copilot as pair engineers to design and ship real projects, with the same rigor as production.</p>
+    </article>
+    <article class="card">
+      <p class="emoji">✍️</p>
+      <h3>Writing it down</h3>
+      <p>Honest write-ups of how each build came together, so you can design your own.</p>
+    </article>
+  </div>
+</section>
 
-    <section>
-        <div class="container">
-            <h2 class="section-header">Articles of Interest</h2>
-            <ul>
-                <li><a href="https://kubernetes.io/docs/home/" target="_blank">Kubernetes Documentation</a></li>
-                <li><a href="https://aws.amazon.com/blogs/" target="_blank">AWS Blog: Latest Cloud Innovations</a></li>
-                <li><a href="https://thenewstack.io/" target="_blank">The New Stack - DevOps and Cloud Engineering</a></li>
-            </ul>
-            <p>
-                Here are some of the latest articles and resources that inspire my work and drive my interest in cloud-native technologies.
-            </p>
-        </div>
-    </section>
+<section id="projects" class="wrap">
+  <h2>Projects</h2>
+  <div class="cards">
+    <article class="card project">
+      <p class="tag">Python · LLM agents · Research</p>
+      <h3>📈 Tradebot</h3>
+      <p>A forward-test harness that checks, with evidence, whether a multi-agent LLM trading framework beats simple baselines. The LLM proposes, plain code enforces the risk limits. Paper money only.</p>
+      <p class="status"><a href="{{ '/blog/2026/12/tradebot-llm-trading-agent/' | relative_url }}">Read the write-up &rarr;</a></p>
+    </article>
+    <article class="card project">
+      <p class="tag">Home Assistant · iPad · GitOps</p>
+      <h3>🏠 Home Dashboard</h3>
+      <p>A wall-mounted iPad panel for the whole house, with every change checked in CI and weekly update PRs. The home gets production treatment.</p>
+      <p class="status">Write-up coming soon</p>
+    </article>
+    <article class="card project">
+      <p class="tag">Self-hosting · Docker · Storage</p>
+      <h3>💾 Home NAS</h3>
+      <p>Moving the smart home and self-hosted services from a Mac onto a UGREEN NAS, documented as a series while it happens.</p>
+      <p class="status">In progress</p>
+    </article>
+  </div>
+</section>
 
-    <!-- Twitter Embed Section -->
-    <section>
-        <div class="container">
-            <h2 class="section-header">Latest Tweets</h2>
-            <a class="twitter-timeline" data-theme="dark" href="https://twitter.com/prathamesh_p13?ref_src=twsrc%5Etfw">Tweets by prathamesh_p13</a> <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
-            <p>Stay updated with my latest tweets and thoughts on DevOps, cloud technologies, and more!</p>
-        </div>
-    </section>
+<section class="wrap split">
+  <div>
+    <h2>Latest writing</h2>
+    {% if site.posts.size > 0 %}
+    <ul class="post-list">
+      {% for post in site.posts limit:3 %}
+      <li><a href="{{ post.url | relative_url }}">{{ post.title }}</a> <span class="muted">{{ post.date | date: "%b %-d, %Y" }}</span></li>
+      {% endfor %}
+    </ul>
+    {% else %}
+    <p>More write-ups are on the way.</p>
+    {% endif %}
+    <p><a href="{{ '/blog/' | relative_url }}">Visit the blog &rarr;</a> · <a href="{{ '/feed.xml' | relative_url }}">RSS</a></p>
+  </div>
+  <div>
+    <h2>Off the clock</h2>
+    <p class="chips">
+      <span>🥾 Hiking Oregon</span><span>✈️ Travelling</span><span>🚲 Casual biking</span><span>🏏 Cricket</span>
+      <span>🏠 Home automation</span><span>📺 Tech blogs and vlogs</span><span>🚗 Auto enthusiast</span>
+    </p>
+    <p><a href="{{ '/about/#interests' | relative_url }}">More about me &rarr;</a></p>
+  </div>
+</section>
 
-    <section>
-        <div class="container">
-            <a href="https://github.com/patkarp" class="profile-link" target="_blank">Visit My GitHub Profile</a>
-            <br><br>
-            <a href="https://www.linkedin.com/in/prathameshpatkar/" class="profile-link" target="_blank">Visit My LinkedIn Profile</a>
-        </div>
-    </section>
-
-    <footer>
-        <p>&copy; 2015 Prathamesh Patkar | Built with ❤️ using HTML & CSS</p>
-    </footer>
-
-</body>
-</html>
+<section id="work-with-me" class="wrap">
+  <div class="panel cta-band">
+    <div>
+      <h2>Work with me</h2>
+      <ul class="checks">
+        <li><strong>Roles</strong> in SRE, platform engineering, security hardening and AI-driven engineering</li>
+        <li><strong>Consulting</strong> on designing an AI-assisted project, from first idea to a working, tested build</li>
+        <li><strong>Reliability reviews</strong> for cloud, IaC and CI/CD setups</li>
+      </ul>
+    </div>
+    <p><a class="btn" href="{{ site.linkedin }}">Message me on LinkedIn</a></p>
+  </div>
+</section>
