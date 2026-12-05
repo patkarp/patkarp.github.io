@@ -10,6 +10,10 @@ Every few weeks someone posts a screenshot of an AI agent "beating the market." 
 
 This post is about how I designed it with Claude as my pair engineer, and the decisions that made the test fair. It's a research project with paper money only. Nothing here is financial advice.
 
+
+![Tradebot architecture: a daily scheduled run asks TradingAgents and an SMA baseline for decisions, logs them append-only, scores them later, and only sends paper orders through a deterministic risk guard]({{ '/assets/img/posts/tradebot-architecture.svg' | relative_url }})
+*How Tradebot fits together. The LLM only ever produces a signal; everything that touches money is plain code.*
+
 ## The question
 
 [TradingAgents](https://github.com/TauricResearch/TradingAgents) is an open-source multi-agent framework. Separate LLM "analysts" read news, fundamentals, social sentiment and technicals, debate each other, and produce a BUY, HOLD or SELL call. It's an impressive demo. The real question is simpler:
@@ -77,6 +81,13 @@ The difference between a weekend demo and something you can leave running is all
 - API keys live in the macOS Keychain, not in a file.
 - A local dashboard shows live signals, progress toward 30 BUYs, the scorecard vs SPY, price charts with every decision marked, and the analyst reports behind each LLM call.
 - Offline tests cover the risk rules and scoring.
+
+![Tradebot dashboard showing run buttons, decision counts, progress toward 30 BUYs per source, and the latest signals from both sources side by side]({{ '/assets/img/posts/tradebot-dashboard-overview.png' | relative_url }})
+*The local dashboard after the first two trading days: 20 decisions logged, and a long way to go before 30 BUYs per source.*
+
+
+![Tradebot decision history: each ticker gets a decision from the SMA baseline in seconds and from TradingAgents in about 45-75 minutes, with the analyst reports one click away]({{ '/assets/img/posts/tradebot-dashboard-history.png' | relative_url }})
+*Every decision is logged with how long it took and why. The LLM calls take close to an hour each on a laptop; the baseline takes two seconds.*
 
 ## Where it stands
 
