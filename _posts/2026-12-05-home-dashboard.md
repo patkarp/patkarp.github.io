@@ -13,10 +13,13 @@ This is how I built it with Claude, and a short guide at the end if you want to 
 <figure class="wide"><img src="{{ '/assets/img/posts/home-dashboard-living-1.jpg' | relative_url }}" alt="Home Dashboard living-room home screen on an iPad: status chips, quick controls, climate, a dimmer and camera tiles"><figcaption>The living-room iPad's home screen. Shown with sample data.</figcaption></figure>
 
 
-![Home Dashboard architecture: devices connect to Home Assistant, which serves two iPad wall panels over its WebSocket API; the config lives in GitHub with CI checks, Renovate update PRs and daily backups to the NAS]({{ '/assets/img/posts/home-dashboard-architecture.svg' | relative_url }})
-*How it all fits together. The repo is Home Assistant's config folder, so a merge plus a git pull is a deploy.*
+## Architecture
 
-## The pieces
+Three layers do all the work: the devices, Home Assistant in the middle, and the wall panels on top. Underneath sits the GitOps loop that keeps the whole thing versioned, checked and up to date.
+
+<figure class="diagram"><img src="{{ '/assets/img/posts/home-dashboard-architecture.svg' | relative_url }}" alt="Home Dashboard architecture: devices connect to Home Assistant, which serves two iPad wall panels over its WebSocket API; the config lives in GitHub with CI checks, Renovate update PRs and daily backups to the NAS"><figcaption>How it all fits together. The repo is Home Assistant's config folder, so a merge plus a git pull is a deploy.</figcaption></figure>
+
+### The pieces
 
 - **Home Assistant** is the hub. It talks to the thermostat, lights, locks, TVs, speakers, robot vacuums and cameras, and exposes all of them through one API.
 - **Two old iPads** are the wall panels. They're old enough that modern dashboards won't run on their version of Safari, which turned out to shape the whole design.

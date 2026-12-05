@@ -21,3 +21,8 @@ defaults:
     values: { layout: post }
 
 exclude: [README.md, Gemfile, Gemfile.lock, vendor]
+
+# Visitor analytics. Fill in one (or both) and merge; nothing loads while they're empty.
+analytics:
+  goatcounter: ""   # your GoatCounter code, e.g. "patkarp" for patkarp.goatcounter.com
+  google: ""        # a Google Analytics 4 measurement ID, e.g. "G-XXXXXXXXXX"

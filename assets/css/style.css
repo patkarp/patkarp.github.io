@@ -118,3 +118,6 @@ hr { border: 0; border-top: 1px solid var(--border); margin: 2rem 0; }
 .gallery { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1rem; margin: 1.5rem 0; align-items: start; }
 .gallery figure { margin: 0; }
 @media (max-width: 640px) { .gallery { grid-template-columns: 1fr; } }
+.post-body h2 { margin-top: 2.5rem; }
+.post-body figure.diagram { margin: 1.75rem 0 2rem; padding: 0.75rem; background: #0b0d11; border: 1px solid var(--border); border-radius: 12px; }
+.post-body figure.diagram img { border: 0; }
