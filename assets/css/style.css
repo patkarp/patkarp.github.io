@@ -112,3 +112,9 @@ hr { border: 0; border-top: 1px solid var(--border); margin: 2rem 0; }
 }
 .post-body img { display: block; margin: 1.5rem auto 0.4rem; border: 1px solid var(--border); }
 .post-body img + em { display: block; text-align: center; color: var(--muted); font-size: 0.9rem; }
+.post-body figure { margin: 1.5rem 0; }
+.post-body figure img { margin: 0; width: 100%; }
+.post-body figcaption { text-align: center; color: var(--muted); font-size: 0.88rem; margin-top: 0.4rem; }
+.gallery { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1rem; margin: 1.5rem 0; align-items: start; }
+.gallery figure { margin: 0; }
+@media (max-width: 640px) { .gallery { grid-template-columns: 1fr; } }
