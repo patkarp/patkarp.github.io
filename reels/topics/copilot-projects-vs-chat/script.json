@@ -2,7 +2,7 @@
   "title": "Why Copilot and Claude Projects beat plain chat",
   "voice": { "provider": "kokoro", "voice": "am_michael", "speed": 1.08 },
   "theme": { "accent": "#7c5cff", "accent2": "#22d3ee" },
-  "footer": "patkarp.github.io",
+  "footer": "SHIP WITH AI",
   "scenes": [
     {
       "say": "If you paste the same context into an AI chat every single day, you are using AI the slow way.",
@@ -30,8 +30,8 @@
       "visual": { "type": "steps", "title": "Start today", "items": [".github/copilot-instructions.md", "One Claude Project per goal", "Write instructions once"] }
     },
     {
-      "say": "The full write up is on my blog. Follow for practical AI for engineers.",
-      "visual": { "type": "cta", "text": "Stop repeating yourself.\nStart building.", "sub": "Full write-up: patkarp.github.io", "button": "Follow for more" }
+      "say": "Save this for later. And follow Ship With AI for practical AI for engineers.",
+      "visual": { "type": "cta", "text": "Stop repeating yourself.\nStart building.", "sub": "Save this for your next project", "button": "Follow Ship With AI" }
     }
   ]
 }

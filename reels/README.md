@@ -36,7 +36,7 @@ Keep each scene's `say` to 1-3 short sentences; ~150 spoken words is about 60 se
   "title": "Why Copilot and Claude Projects beat plain chat",
   "voice": { "provider": "kokoro", "voice": "am_michael", "speed": 1.08 },
   "theme": { "accent": "#7c5cff", "accent2": "#22d3ee" },
-  "footer": "patkarp.github.io",
+  "footer": "SHIP WITH AI",
   "scenes": [ { "say": "Narration for this scene.", "visual": { "type": "hook", ... } } ]
 }
 ```
@@ -69,5 +69,5 @@ samples for one sentence, then set `"provider": "clone"` in the script (or
 
 ## Posting
 
-Upload `out/<slug>.mp4` as a Reel. Add "Voiceover: AI" in the caption and
+Upload `out/<slug>.mp4` as a Reel. Keep scripts anonymous: brand as Ship With AI, no real name, employer or personal site. Add "Voiceover: AI" in the caption and
 keep Instagram's AI label on.
