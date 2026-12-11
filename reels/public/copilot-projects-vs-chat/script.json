@@ -1,0 +1,37 @@
+{
+  "title": "Why Copilot and Claude Projects beat plain chat",
+  "voice": { "provider": "kokoro", "voice": "am_michael", "speed": 1.08 },
+  "theme": { "accent": "#7c5cff", "accent2": "#22d3ee" },
+  "footer": "patkarp.github.io",
+  "scenes": [
+    {
+      "say": "If you paste the same context into an AI chat every single day, you are using AI the slow way.",
+      "visual": { "type": "hook", "kicker": "AI for engineers", "text": "You're using AI\nthe slow way" }
+    },
+    {
+      "say": "Plain chat starts from zero. It doesn't know your code, your conventions, or what you decided yesterday. So you copy, paste, explain, and repeat.",
+      "visual": { "type": "loop", "title": "Plain chat", "steps": ["Copy", "Paste", "Explain", "Repeat"], "note": "Every chat starts from zero" }
+    },
+    {
+      "say": "GitHub Copilot lives inside your editor. It sees your open files, your repo, and your instructions file. So its suggestions fit your code, not a generic example.",
+      "visual": { "type": "flow", "title": "GitHub Copilot", "nodes": ["Your repo + open files", "copilot-instructions.md", "Copilot in your editor", "Code that fits your stack"] }
+    },
+    {
+      "say": "Claude Projects keep your docs, decisions, and instructions in one place. Every new conversation starts with that knowledge already loaded.",
+      "visual": { "type": "hub", "title": "Claude Projects", "center": "Project", "items": ["Docs", "Decisions", "Instructions", "Past work"], "note": "Every new chat starts informed" }
+    },
+    {
+      "say": "The real difference is context. Chat makes you carry it. Copilot and Projects carry it for you.",
+      "visual": { "type": "compare", "left": "Plain chat", "right": "Copilot + Projects",
+        "rows": [["Context", "You paste it", "Always there"], ["Memory", "None", "Built in"], ["Lives in", "A browser tab", "Your workspace"], ["Output", "Generic", "Fits your stack"]] }
+    },
+    {
+      "say": "To start today: add a Copilot instructions file to your repo. Create one Claude Project per goal. And write your instructions once, not every time.",
+      "visual": { "type": "steps", "title": "Start today", "items": [".github/copilot-instructions.md", "One Claude Project per goal", "Write instructions once"] }
+    },
+    {
+      "say": "The full write up is on my blog. Follow for practical AI for engineers.",
+      "visual": { "type": "cta", "text": "Stop repeating yourself.\nStart building.", "sub": "Full write-up: patkarp.github.io", "button": "Follow for more" }
+    }
+  ]
+}

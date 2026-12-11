@@ -20,7 +20,7 @@ defaults:
   - scope: { path: "", type: posts }
     values: { layout: post }
 
-exclude: [README.md, Gemfile, Gemfile.lock, vendor]
+exclude: [README.md, Gemfile, Gemfile.lock, vendor, reels]
 
 # Visitor analytics. Fill in one (or both) and merge; nothing loads while they're empty.
 analytics:
